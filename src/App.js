@@ -1,23 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import Item from "./Item";
+
+const shoppingListItem = [
+  { id: "1", name: "banana", checked: false },
+  { id: "2", name: "bread", checked: true },
+  { id: "3", name: "milk", checked: false },
+  { id: "4", name: "apples", checked: true },
+];
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      {shoppingListItem.map((item) => (
+        <Item key={item.id} name={item.name} checked={item.checked} />
+      ))}
     </div>
   );
 }
