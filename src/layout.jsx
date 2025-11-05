@@ -15,7 +15,13 @@ function Layout() {
         some navigation here - -{" "}
         {loggedInUser ? userMap[loggedInUser].name : null}
         {loggedInUser ? (
-          <Button onClick={() => setLoggedInUser()}>logout</Button>
+          <Button
+            onClick={() => setLoggedInUser()}
+            size="sm"
+            variant="outline-secondary"
+          >
+            logout
+          </Button>
         ) : null}
       </div>
       <Container fluid className="p-0">
